@@ -21,6 +21,9 @@ on:
       - 'backend/src/**'
       - 'backend/tests/unit/**'
 
+permissions:
+  contents: read
+
 jobs:
   test:
 

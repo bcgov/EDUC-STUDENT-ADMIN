@@ -42,8 +42,14 @@ env:
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   deploy-prod:
+    permissions:
+      contents: read
+      issues: write
     name: Deploy to PROD
     runs-on: ubuntu-22.04
     environment: production

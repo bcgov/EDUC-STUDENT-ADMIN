@@ -18,6 +18,9 @@ on:
     paths: 
       - 'frontend/src/**'
 
+permissions:
+  contents: read
+
 jobs:
   test:
 
