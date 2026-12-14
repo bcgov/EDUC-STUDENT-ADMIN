@@ -1,4 +1,4 @@
-FROM artifacts.developer.gov.bc.ca/docker-remote/node:22.23.4-alpine3.23 AS build-stage
+FROM artifacts.developer.gov.bc.ca/docker-remote/node:22.24.0-alpine3.24 AS build-stage
 WORKDIR /frontend
 COPY package*.json .npmrc ./
 RUN npm install
